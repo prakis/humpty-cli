@@ -1,0 +1,35 @@
+{
+  "name": "humptyio",
+  "version": "0.1.2",
+  "description": "Humpty cli - a command-line tool powered by humpty.io",
+  "main": "humpty.js",
+  "bin": {
+    "humpty": "./humpty.js"
+  },
+  "files": [
+    "humpty.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "humpty",
+    "cli",
+    "humptyio"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prakis/humpty-cli.git"
+  },
+  "author": "Kishore",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/prakis/humpty-cli/issues"
+  },
+  "homepage": "https://humpty.io"
+}
